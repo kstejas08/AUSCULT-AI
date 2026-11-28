@@ -1,0 +1,101 @@
+{
+  "labels": [
+    "No adventitious sounds",
+    "Abnormal sound pattern"
+  ],
+  "dataset": "ICBHI 2017 (Kaggle vbookshelf mirror)",
+  "sampling": "All available recordings; annotated cycles >=0.5 s",
+  "split_seed": [
+    42,
+    43
+  ],
+  "model": "Histogram Gradient Boosting, 180 iterations, 15 leaves",
+  "candidate_validation_scores": [
+    {
+      "model": "Random Forest, 200 trees, max depth 18",
+      "validation_macro_f1": 0.5087094387983472
+    },
+    {
+      "model": "Histogram Gradient Boosting, 180 iterations, 15 leaves",
+      "validation_macro_f1": 0.5421674135979131
+    }
+  ],
+  "training_balance": "Minority cycles oversampled within training data only",
+  "features": "32 log-Mel means/stds + 13 MFCC means/stds; 4 kHz, FFT 512, hop 128",
+  "train": {
+    "participants": 75,
+    "cycles": 3563,
+    "class_counts": [
+      2224,
+      1339
+    ]
+  },
+  "validation": {
+    "participants": 25,
+    "cycles": 1596,
+    "class_counts": [
+      586,
+      1010
+    ]
+  },
+  "test": {
+    "participants": 26,
+    "cycles": 1698,
+    "class_counts": [
+      798,
+      900
+    ]
+  },
+  "macro_f1": 0.5834080292662309,
+  "balanced_accuracy": 0.587126148705096,
+  "accuracy": 0.5836277974087162,
+  "majority_baseline_accuracy": 0.46996466431095407,
+  "confusion_matrix": [
+    [
+      515,
+      283
+    ],
+    [
+      424,
+      476
+    ]
+  ],
+  "classification_report": {
+    "No adventitious sounds": {
+      "precision": 0.5484558040468583,
+      "recall": 0.6453634085213033,
+      "f1-score": 0.5929763960852044,
+      "support": 798.0
+    },
+    "Abnormal sound pattern": {
+      "precision": 0.6271409749670619,
+      "recall": 0.5288888888888889,
+      "f1-score": 0.5738396624472574,
+      "support": 900.0
+    },
+    "accuracy": 0.5836277974087162,
+    "macro avg": {
+      "precision": 0.5877983895069601,
+      "recall": 0.587126148705096,
+      "f1-score": 0.5834080292662309,
+      "support": 1698.0
+    },
+    "weighted avg": {
+      "precision": 0.5901617250292984,
+      "recall": 0.5836277974087162,
+      "f1-score": 0.5828332510474233,
+      "support": 1698.0
+    }
+  },
+  "uncertainty_threshold": 0.65,
+  "threshold_method": "Validation threshold grid targeting >=70% selective accuracy and >=20% coverage; fallback 0.65 if none qualify",
+  "validation_target_met": false,
+  "limitations": [
+    "Research prototype; no clinical or smartphone validation",
+    "Scores are uncalibrated model outputs",
+    "Participant-separated internal evaluation, not the official ICBHI benchmark; model development was exploratory",
+    "No sound category rules out disease"
+  ],
+  "task": "Binary acoustic screening research: absence/presence of annotated crackles or wheezes",
+  "development_note": "Binary fallback checked after weak exploratory four-category performance; internal evaluation, not a locked external test"
+}

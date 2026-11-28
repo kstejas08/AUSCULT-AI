@@ -1,0 +1,508 @@
+[
+  {
+    "id": "test-01",
+    "url": "samples/challenge-01.wav",
+    "source": {
+      "file": "101_1b1_Al_sc_Meditron.wav",
+      "start": 0,
+      "end": 15
+    },
+    "annotations": [
+      {
+        "start": 0.036,
+        "end": 0.579,
+        "label": 0
+      },
+      {
+        "start": 0.579,
+        "end": 2.45,
+        "label": 0
+      },
+      {
+        "start": 2.45,
+        "end": 3.893,
+        "label": 0
+      },
+      {
+        "start": 3.893,
+        "end": 5.793,
+        "label": 0
+      },
+      {
+        "start": 5.793,
+        "end": 7.521,
+        "label": 0
+      },
+      {
+        "start": 7.521,
+        "end": 9.279,
+        "label": 0
+      },
+      {
+        "start": 9.279,
+        "end": 11.15,
+        "label": 0
+      },
+      {
+        "start": 11.15,
+        "end": 13.036,
+        "label": 0
+      },
+      {
+        "start": 13.036,
+        "end": 14.721,
+        "label": 0
+      },
+      {
+        "start": 14.721,
+        "end": 15,
+        "label": 0
+      }
+    ],
+    "selection": "First eligible unique test recording in source order for each annotation category; model predictions are not used in selection",
+    "primary_label": 0
+  },
+  {
+    "id": "test-02",
+    "url": "samples/challenge-02.wav",
+    "source": {
+      "file": "101_1b1_Pr_sc_Meditron.wav",
+      "start": 0,
+      "end": 15
+    },
+    "annotations": [
+      {
+        "start": 0.036,
+        "end": 1.264,
+        "label": 0
+      },
+      {
+        "start": 1.264,
+        "end": 3.422,
+        "label": 0
+      },
+      {
+        "start": 3.422,
+        "end": 5.55,
+        "label": 0
+      },
+      {
+        "start": 5.55,
+        "end": 7.436,
+        "label": 0
+      },
+      {
+        "start": 7.436,
+        "end": 9.221,
+        "label": 0
+      },
+      {
+        "start": 9.221,
+        "end": 11.264,
+        "label": 0
+      },
+      {
+        "start": 11.264,
+        "end": 13.264,
+        "label": 0
+      },
+      {
+        "start": 13.264,
+        "end": 15,
+        "label": 0
+      }
+    ],
+    "selection": "First eligible unique test recording in source order for each annotation category; model predictions are not used in selection",
+    "primary_label": 0
+  },
+  {
+    "id": "test-03",
+    "url": "samples/challenge-03.wav",
+    "source": {
+      "file": "105_1b1_Tc_sc_Meditron.wav",
+      "start": 0,
+      "end": 15
+    },
+    "annotations": [
+      {
+        "start": 0.036,
+        "end": 2.279,
+        "label": 0
+      },
+      {
+        "start": 2.279,
+        "end": 4.879,
+        "label": 0
+      },
+      {
+        "start": 4.879,
+        "end": 7.507,
+        "label": 0
+      },
+      {
+        "start": 7.507,
+        "end": 10.336,
+        "label": 0
+      },
+      {
+        "start": 10.336,
+        "end": 13.364,
+        "label": 0
+      },
+      {
+        "start": 13.364,
+        "end": 15,
+        "label": 0
+      }
+    ],
+    "selection": "First eligible unique test recording in source order for each annotation category; model predictions are not used in selection",
+    "primary_label": 0
+  },
+  {
+    "id": "test-04",
+    "url": "samples/challenge-04.wav",
+    "source": {
+      "file": "112_1b1_Ar_sc_Meditron.wav",
+      "start": 37.101,
+      "end": 52.101
+    },
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2.0,
+        "label": 0
+      },
+      {
+        "start": 2.0,
+        "end": 5.9510000000000005,
+        "label": 1
+      },
+      {
+        "start": 5.9510000000000005,
+        "end": 9.375999999999998,
+        "label": 0
+      },
+      {
+        "start": 9.375999999999998,
+        "end": 12.057000000000002,
+        "label": 0
+      },
+      {
+        "start": 12.057000000000002,
+        "end": 14.947000000000003,
+        "label": 0
+      },
+      {
+        "start": 14.947000000000003,
+        "end": 15.0,
+        "label": 0
+      }
+    ],
+    "selection": "First eligible unique test recording in source order for each annotation category; model predictions are not used in selection",
+    "primary_label": 1
+  },
+  {
+    "id": "test-05",
+    "url": "samples/challenge-05.wav",
+    "source": {
+      "file": "112_1b1_Lr_sc_Meditron.wav",
+      "start": 3.3339,
+      "end": 18.3339
+    },
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2.0,
+        "label": 3
+      },
+      {
+        "start": 2.0,
+        "end": 5.0364,
+        "label": 1
+      },
+      {
+        "start": 5.0364,
+        "end": 7.9391,
+        "label": 3
+      },
+      {
+        "start": 7.9391,
+        "end": 10.7241,
+        "label": 1
+      },
+      {
+        "start": 10.7241,
+        "end": 13.130099999999999,
+        "label": 1
+      },
+      {
+        "start": 13.130099999999999,
+        "end": 15.0,
+        "label": 0
+      }
+    ],
+    "selection": "First eligible unique test recording in source order for each annotation category; model predictions are not used in selection",
+    "primary_label": 1
+  },
+  {
+    "id": "test-06",
+    "url": "samples/challenge-06.wav",
+    "source": {
+      "file": "112_1p1_Pl_sc_Litt3200.wav",
+      "start": 0.3805999999999998,
+      "end": 15.3806
+    },
+    "annotations": [
+      {
+        "start": 2.0,
+        "end": 4.951700000000001,
+        "label": 1
+      },
+      {
+        "start": 4.951700000000001,
+        "end": 7.8742,
+        "label": 0
+      },
+      {
+        "start": 7.8742,
+        "end": 10.7004,
+        "label": 3
+      },
+      {
+        "start": 10.7004,
+        "end": 13.845400000000001,
+        "label": 3
+      },
+      {
+        "start": 13.845400000000001,
+        "end": 15.0,
+        "label": 3
+      }
+    ],
+    "selection": "First eligible unique test recording in source order for each annotation category; model predictions are not used in selection",
+    "primary_label": 1
+  },
+  {
+    "id": "test-07",
+    "url": "samples/challenge-07.wav",
+    "source": {
+      "file": "112_1p1_Ll_sc_Litt3200.wav",
+      "start": 9.015,
+      "end": 24.015
+    },
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2.0,
+        "label": 0
+      },
+      {
+        "start": 2.0,
+        "end": 5.542,
+        "label": 2
+      },
+      {
+        "start": 5.542,
+        "end": 8.431000000000001,
+        "label": 2
+      },
+      {
+        "start": 8.431000000000001,
+        "end": 11.062999999999999,
+        "label": 2
+      },
+      {
+        "start": 11.062999999999999,
+        "end": 13.951999999999998,
+        "label": 0
+      },
+      {
+        "start": 13.951999999999998,
+        "end": 15.0,
+        "label": 2
+      }
+    ],
+    "selection": "First eligible unique test recording in source order for each annotation category; model predictions are not used in selection",
+    "primary_label": 1
+  },
+  {
+    "id": "test-08",
+    "url": "samples/challenge-08.wav",
+    "source": {
+      "file": "112_1p1_Pr_sc_Litt3200.wav",
+      "start": 3.5452000000000004,
+      "end": 18.5452
+    },
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2.0,
+        "label": 0
+      },
+      {
+        "start": 2.0,
+        "end": 4.806399999999999,
+        "label": 2
+      },
+      {
+        "start": 4.806399999999999,
+        "end": 7.8068,
+        "label": 2
+      },
+      {
+        "start": 7.8068,
+        "end": 11.3198,
+        "label": 2
+      },
+      {
+        "start": 11.3198,
+        "end": 14.241799999999998,
+        "label": 2
+      },
+      {
+        "start": 14.241799999999998,
+        "end": 15.0,
+        "label": 2
+      }
+    ],
+    "selection": "First eligible unique test recording in source order for each annotation category; model predictions are not used in selection",
+    "primary_label": 1
+  },
+  {
+    "id": "test-09",
+    "url": "samples/challenge-09.wav",
+    "source": {
+      "file": "141_1b1_Pr_mc_LittC2SE.wav",
+      "start": 1.222,
+      "end": 16.222
+    },
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2.0,
+        "label": 0
+      },
+      {
+        "start": 2.0,
+        "end": 7.742000000000001,
+        "label": 2
+      },
+      {
+        "start": 7.742000000000001,
+        "end": 13.085,
+        "label": 2
+      },
+      {
+        "start": 13.085,
+        "end": 15.000000000000002,
+        "label": 3
+      }
+    ],
+    "selection": "First eligible unique test recording in source order for each annotation category; model predictions are not used in selection",
+    "primary_label": 1
+  },
+  {
+    "id": "test-10",
+    "url": "samples/challenge-10.wav",
+    "source": {
+      "file": "141_1b2_Ar_mc_LittC2SE.wav",
+      "start": 8.821,
+      "end": 20.0
+    },
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2.0,
+        "label": 2
+      },
+      {
+        "start": 2.0,
+        "end": 6.543000000000001,
+        "label": 3
+      },
+      {
+        "start": 6.543000000000001,
+        "end": 10.843000000000002,
+        "label": 2
+      },
+      {
+        "start": 10.843000000000002,
+        "end": 11.142999999999999,
+        "label": 0
+      }
+    ],
+    "selection": "First eligible unique test recording in source order for each annotation category; model predictions are not used in selection",
+    "primary_label": 1
+  },
+  {
+    "id": "test-11",
+    "url": "samples/challenge-11.wav",
+    "source": {
+      "file": "141_1b2_Pr_mc_LittC2SE.wav",
+      "start": 0,
+      "end": 15
+    },
+    "annotations": [
+      {
+        "start": 0.022,
+        "end": 0.564,
+        "label": 0
+      },
+      {
+        "start": 0.564,
+        "end": 5.25,
+        "label": 3
+      },
+      {
+        "start": 5.25,
+        "end": 9.521,
+        "label": 3
+      },
+      {
+        "start": 9.521,
+        "end": 13.879,
+        "label": 2
+      },
+      {
+        "start": 13.879,
+        "end": 15,
+        "label": 3
+      }
+    ],
+    "selection": "First eligible unique test recording in source order for each annotation category; model predictions are not used in selection",
+    "primary_label": 1
+  },
+  {
+    "id": "test-12",
+    "url": "samples/challenge-12.wav",
+    "source": {
+      "file": "141_1b3_Pr_mc_LittC2SE.wav",
+      "start": 0,
+      "end": 15
+    },
+    "annotations": [
+      {
+        "start": 0.022,
+        "end": 2.036,
+        "label": 3
+      },
+      {
+        "start": 2.036,
+        "end": 6.364,
+        "label": 3
+      },
+      {
+        "start": 6.364,
+        "end": 10.921,
+        "label": 3
+      },
+      {
+        "start": 10.921,
+        "end": 15,
+        "label": 3
+      }
+    ],
+    "selection": "First eligible unique test recording in source order for each annotation category; model predictions are not used in selection",
+    "primary_label": 1
+  }
+]

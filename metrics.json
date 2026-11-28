@@ -1,0 +1,135 @@
+{
+  "labels": [
+    "No adventitious sounds",
+    "Crackles",
+    "Wheezes",
+    "Crackles + wheezes"
+  ],
+  "dataset": "ICBHI 2017 (Kaggle vbookshelf mirror)",
+  "sampling": "All available recordings; annotated cycles >=0.5 s",
+  "split_seed": [
+    42,
+    43
+  ],
+  "model": "Histogram Gradient Boosting, 180 iterations, 15 leaves",
+  "candidate_validation_scores": [
+    {
+      "model": "Random Forest, 200 trees, max depth 18",
+      "validation_macro_f1": 0.3252602834819312
+    },
+    {
+      "model": "Histogram Gradient Boosting, 180 iterations, 15 leaves",
+      "validation_macro_f1": 0.33750906658958346
+    }
+  ],
+  "training_balance": "Minority cycles oversampled within training data only",
+  "features": "32 log-Mel means/stds + 13 MFCC means/stds; 4 kHz, FFT 512, hop 128",
+  "train": {
+    "participants": 75,
+    "cycles": 3563,
+    "class_counts": [
+      2224,
+      805,
+      369,
+      165
+    ]
+  },
+  "validation": {
+    "participants": 25,
+    "cycles": 1596,
+    "class_counts": [
+      586,
+      540,
+      291,
+      179
+    ]
+  },
+  "test": {
+    "participants": 26,
+    "cycles": 1698,
+    "class_counts": [
+      798,
+      516,
+      222,
+      162
+    ]
+  },
+  "macro_f1": 0.33766286546370927,
+  "balanced_accuracy": 0.33695773569804577,
+  "accuracy": 0.47644287396937574,
+  "majority_baseline_accuracy": 0.46996466431095407,
+  "confusion_matrix": [
+    [
+      589,
+      147,
+      48,
+      14
+    ],
+    [
+      316,
+      157,
+      35,
+      8
+    ],
+    [
+      134,
+      33,
+      50,
+      5
+    ],
+    [
+      78,
+      24,
+      47,
+      13
+    ]
+  ],
+  "classification_report": {
+    "No adventitious sounds": {
+      "precision": 0.5273052820053715,
+      "recall": 0.7380952380952381,
+      "f1-score": 0.6151436031331593,
+      "support": 798.0
+    },
+    "Crackles": {
+      "precision": 0.43490304709141275,
+      "recall": 0.30426356589147285,
+      "f1-score": 0.3580387685290764,
+      "support": 516.0
+    },
+    "Wheezes": {
+      "precision": 0.2777777777777778,
+      "recall": 0.22522522522522523,
+      "f1-score": 0.24875621890547264,
+      "support": 222.0
+    },
+    "Crackles + wheezes": {
+      "precision": 0.325,
+      "recall": 0.08024691358024691,
+      "f1-score": 0.12871287128712872,
+      "support": 162.0
+    },
+    "accuracy": 0.47644287396937574,
+    "macro avg": {
+      "precision": 0.3912465267186405,
+      "recall": 0.33695773569804577,
+      "f1-score": 0.33766286546370927,
+      "support": 1698.0
+    },
+    "weighted avg": {
+      "precision": 0.4473005029482462,
+      "recall": 0.47644287396937574,
+      "f1-score": 0.4427019821005856,
+      "support": 1698.0
+    }
+  },
+  "uncertainty_threshold": 0.65,
+  "threshold_method": "Validation threshold grid targeting >=70% selective accuracy and >=20% coverage; fallback 0.65 if none qualify",
+  "validation_target_met": false,
+  "limitations": [
+    "Research prototype; no clinical or smartphone validation",
+    "Scores are uncalibrated model outputs",
+    "Participant-separated internal evaluation, not the official ICBHI benchmark; model development was exploratory",
+    "No sound category rules out disease"
+  ]
+}

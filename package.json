@@ -1,0 +1,6 @@
+{
+  "name": "auscult-ai",
+  "private": true,
+  "type": "module",
+  "description": "Recovered browser application for the AUSCULT AI research prototype"
+}

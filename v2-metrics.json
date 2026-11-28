@@ -1,0 +1,123 @@
+{
+  "version": "v2",
+  "task": "Presence versus absence of expert-annotated crackles/wheezes",
+  "model": "Spectral features + RBF SVM",
+  "feature_dimension": 90,
+  "candidates": [
+    {
+      "name": "Temporal features + Gradient Boosting",
+      "validation_balanced_accuracy": 0.5941658500321022,
+      "validation_macro_f1": 0.5454679370466611,
+      "selection_score": 0.5698168935393817
+    },
+    {
+      "name": "Temporal features + Extra Trees",
+      "validation_balanced_accuracy": 0.5792974689960464,
+      "validation_macro_f1": 0.4903158929785666,
+      "selection_score": 0.5348066809873064
+    },
+    {
+      "name": "Temporal features + RBF SVM",
+      "validation_balanced_accuracy": 0.5845791234413543,
+      "validation_macro_f1": 0.5444774527936331,
+      "selection_score": 0.5645282881174938
+    },
+    {
+      "name": "Spectral features + RBF SVM",
+      "validation_balanced_accuracy": 0.5878113067279425,
+      "validation_macro_f1": 0.5568396345147,
+      "selection_score": 0.5723254706213212
+    },
+    {
+      "name": "Temporal features + regularized SVM",
+      "validation_balanced_accuracy": 0.5849052140708951,
+      "validation_macro_f1": 0.5475167279238526,
+      "selection_score": 0.5662109709973739
+    }
+  ],
+  "selection_rule": "Mean of validation balanced accuracy and macro F1; no test selection",
+  "train": {
+    "participants": 75,
+    "cycles": 3563,
+    "class_counts": [
+      2224,
+      1339
+    ]
+  },
+  "validation": {
+    "participants": 25,
+    "cycles": 1596,
+    "class_counts": [
+      586,
+      1010
+    ]
+  },
+  "test": {
+    "participants": 26,
+    "cycles": 1698,
+    "class_counts": [
+      798,
+      900
+    ]
+  },
+  "balanced_accuracy": 0.6067418546365915,
+  "macro_f1": 0.6068295473476097,
+  "accuracy": 0.6095406360424028,
+  "confusion_matrix": [
+    [
+      447,
+      351
+    ],
+    [
+      312,
+      588
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.5889328063241107,
+      "recall": 0.5601503759398496,
+      "f1-score": 0.5741811175337187,
+      "support": 798.0
+    },
+    "1": {
+      "precision": 0.6261980830670927,
+      "recall": 0.6533333333333333,
+      "f1-score": 0.6394779771615008,
+      "support": 900.0
+    },
+    "accuracy": 0.6095406360424028,
+    "macro avg": {
+      "precision": 0.6075654446956017,
+      "recall": 0.6067418546365915,
+      "f1-score": 0.6068295473476097,
+      "support": 1698.0
+    },
+    "weighted avg": {
+      "precision": 0.6086847197921225,
+      "recall": 0.6095406360424028,
+      "f1-score": 0.6087907604459707,
+      "support": 1698.0
+    }
+  },
+  "brier_score": 0.2484683024634697,
+  "operating_threshold": 0.6400000000000003,
+  "uncertainty_margin": 0.1,
+  "baseline_balanced_accuracy": 0.587126148705096,
+  "baseline_macro_f1": 0.5834080292662309,
+  "baseline_accuracy": 0.5836277974087162,
+  "development_note": "Exploratory internal evaluation on the same participant split previously examined during baseline development. No fresh external or clinical test. Calibration fit on validation scores after model selection; probability quality needs independent evaluation.",
+  "dataset": "ICBHI 2017, Kaggle vbookshelf mirror",
+  "features": "285 deterministic spectral, cepstral and temporal features (first 90 retain original baseline definition)",
+  "split_seed": [
+    42,
+    43
+  ],
+  "created_utc": "2026-11-17T09:15:43Z",
+  "limitations": [
+    "No clinical or ordinary smartphone validation",
+    "Timeline is sliding-window model scoring, not validated event localization",
+    "Patient recordings remain grouped; cycle outcomes are correlated",
+    "No sound category rules out disease"
+  ]
+}
