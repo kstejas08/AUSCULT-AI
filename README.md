@@ -1,6 +1,6 @@
 # AUSCULT AI
 
-A respiratory sound review research prototype by **Tejas K S and Gokul Krishna S**, built for Studio Hours, organised by IEEE CS at PES University in collaboration with OpenAI Student Collective. Awarded second prize at the event.
+A respiratory sound review research prototype built for Studio Hours, organised by IEEE CS at PES University in collaboration with OpenAI Student Collective. Awarded second prize at the event.
 
 **[Open the live demo](https://auscult-ai-lab.tawnypin.chatgpt.site/)**
 
